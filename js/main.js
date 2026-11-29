@@ -4,6 +4,7 @@ const burger = document.getElementById('burger');
 const menu = document.getElementById('menu');
 const form = document.getElementById('form');
 const statusMsg = document.getElementById('status');
+const EMAIL = 'jean.gomes@estudante.iftm.edu.br';
 
 // Modo escuro: usa a preferência salva ou a do sistema
 try {
@@ -36,12 +37,9 @@ form.addEventListener('submit', (e) => {
   e.preventDefault();
   const nome = form.nome.value.trim();
   const emailRemetente = form.email.value.trim();
-  const mensagem = form.msg.value.trim();
-
-  if (!nome || !form.email.checkValidity() || !emailRemetente || !mensagem) {
-    statusMsg.textContent = 'Preencha nome, e-mail válido e mensagem sem deixar campos vazios.';
-    return;
-  }
+statusMsg.textContent = 'Abri o Gmail com sua mensagem. Se preferir outro app, use o e-mail acima.';
+  form.reset();
+});
 
   const assunto = 'Contato pelo portfólio - ' + nome;
   const corpo = 'Olá, Jean!\n\n' + mensagem + '\n\nDe: ' + nome + ' (' + emailRemetente + ')';

@@ -12,9 +12,22 @@
   --f-body: 'Manrope', sans-serif;
 }
 
-/* Tema escuro unificado: preferência do sistema (sem forçar claro) ou escolha manual */
-:root[data-theme="dark"],
-:root:not([data-theme="light"]) {
+/* Modo escuro automático quando o sistema prefere escuro e o usuário não forçou "light" */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c0e12;
+    --surface: #151922;
+    --ink: #eef0f4;
+    --muted: #9aa2b1;
+    --line: #272c37;
+    --accent: #8394ff;
+    --on-accent: #0c0e12;
+    --icone: invert(1);
+  }
+}
+
+/* Modo escuro ativado manualmente pelo botão */
+:root[data-theme="dark"] {
   --bg: #0c0e12;
   --surface: #151922;
   --ink: #eef0f4;
@@ -23,20 +36,6 @@
   --accent: #8394ff;
   --on-accent: #0c0e12;
   --icone: invert(1);
-}
-
-/* Em ambientes sem prefers-color-scheme: dark, mantém o tema claro padrão */
-@media not (prefers-color-scheme: dark) {
-  :root:not([data-theme="dark"]) {
-    --bg: #eceef2;
-    --surface: #ffffff;
-    --ink: #0e1116;
-    --muted: #565e6c;
-    --line: #d3d7df;
-    --accent: #2b47ff;
-    --on-accent: #ffffff;
-    --icone: none;
-  }
 }
 
 *,
