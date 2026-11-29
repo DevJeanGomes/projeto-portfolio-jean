@@ -12,7 +12,6 @@
   --f-body: 'Manrope', sans-serif;
 }
 
-/* Modo escuro automático quando o sistema prefere escuro e o usuário não forçou "light" */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0c0e12;
@@ -26,7 +25,6 @@
   }
 }
 
-/* Modo escuro ativado manualmente pelo botão */
 :root[data-theme="dark"] {
   --bg: #0c0e12;
   --surface: #151922;
@@ -645,6 +643,3 @@ h2 {
   font-size: .9rem;
   opacity: .8;
 }
-```[cite: 9, 12]
-
-Basta substituir o conteúdo de `css/style.css` por esse código completo, salvar (`Ctrl + S`) e testar no navegador (`index.html`) tanto no desktop quanto no modo responsivo[cite: 8, 9, 12]. Você quer que eu também monte o `js/main.js` completo com a correção aplicada?

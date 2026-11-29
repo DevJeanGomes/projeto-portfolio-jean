@@ -44,7 +44,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') fecharMenu();
 });
 
-// Formulário: abre o Gmail com a mensagem pronta para o Jean
+// Formulário: abre o Gmail com a mensagem pronta
 if (form && statusMsg) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
