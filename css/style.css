@@ -1,4 +1,4 @@
-/* 1. Variáveis e base */
+/* variáveis e base */
 :root {
   --bg: #eceef2;
   --surface: #ffffff;
@@ -100,7 +100,7 @@ h2 {
   margin-bottom: 2rem;
 }
 
-/* 2. Topo (Flexbox) */
+/* topo (flexbox) */
 .topo {
   position: sticky;
   top: 0;
@@ -181,7 +181,7 @@ h2 {
   display: none;
 }
 
-/* 3. Hero (Grid) */
+	/* hero (grid) */
 .hero {
   padding: clamp(3rem, 9vw, 7rem) 0;
 }
@@ -292,7 +292,7 @@ h2 {
   color: var(--bg);
 }
 
-/* 4. Seções */
+	/* seções */
 .secao {
   padding: clamp(3.5rem, 8vw, 6rem) 0;
 }
@@ -423,7 +423,7 @@ h2 {
   transform: translate(3px, -3px);
 }
 
-/* 5. Contato e rodapé */
+	/* contato e rodapé */
 .rodape {
   background: #0e1116;
   color: #eef0f4;
@@ -521,7 +521,7 @@ h2 {
   opacity: .75;
 }
 
-/* 6. Animações */
+	/* animações */
 @keyframes piscar {
   50% {
     opacity: 0;
@@ -545,7 +545,7 @@ h2 {
   }
 }
 
-/* 7. Responsivo */
+/* responsivo (media queries) */
 @media (max-width: 820px) {
   .hero-grid,
   .sobre-grid,
@@ -602,7 +602,7 @@ h2 {
   }
 }
 
-/* Ajustes: introduções, ilustração do Sobre e e-mail */
+/* textos de apoio, ilustração do sobre e e-mail */
 .intro {
   color: var(--muted);
   max-width: 60ch;

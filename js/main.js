@@ -6,7 +6,7 @@ const form = document.getElementById('form');
 const statusMsg = document.getElementById('status');
 const EMAIL = 'jean.gomes@estudante.iftm.edu.br';
 
-// Modo escuro: usa a preferência salva ou a do sistema
+// recupera o tema salvo
 try {
   const salvo = localStorage.getItem('tema');
   if (salvo) raiz.dataset.theme = salvo;
@@ -44,7 +44,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') fecharMenu();
 });
 
-// Formulário: abre o Gmail com a mensagem pronta
+// formulário: abre o Gmail com a mensagem pronta
 if (form && statusMsg) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -62,7 +62,7 @@ if (form && statusMsg) {
     const url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL) +
       '&su=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
 
-    const janela = window.open(url, '_blank', 'noopener,noreferrer');
+    const janela = window.open(url, '_blank');
     if (!janela) {
       statusMsg.textContent = 'O navegador bloqueou a nova aba. Use o link de e-mail ao lado para enviar.';
       return;
