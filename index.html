@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Jean Gomes, estudante de Análise e Desenvolvimento de Sistemas que está construindo a base em front-end e caminhando para o back end.">
+  <title>Jean Gomes | Portfólio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Syne:wght@700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="img/icone-portfolio.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-flex">
+      <a href="#inicio" class="logo"><img src="img/icone-portfolio.png" alt="" width="24" height="24">Jean Gomes</a>
+      <nav id="menu" aria-label="Navegação principal">
+        <ul class="menu-lista">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="acoes">
+        <button class="icone-btn" id="tema" type="button" aria-label="Alternar modo escuro"><i class="fa-solid fa-circle-half-stroke"></i></button>
+        <button class="icone-btn burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <p class="hero-intro">Olá, eu sou</p>
+          <h1>Jean Gomes</h1>
+          <p class="hero-frase">Estudante de ADS construindo a base em front-end e caminhando para o back end<span class="cursor" aria-hidden="true"></span></p>
+          <div class="hero-botoes">
+            <a href="#projetos" class="btn btn-primario">Ver projetos</a>
+            <a href="#contato" class="btn btn-contorno">Falar comigo</a>
+          </div>
+        </div>
+        <figure class="hero-avatar">
+          <img src="img/avatar.svg" alt="Ilustração de Jean Gomes, desenvolvedor, em estilo plano" width="400" height="400">
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao">
+      <div class="container sobre-grid">
+        <div class="sobre-lado">
+          <h2>Sobre mim</h2>
+          <figure class="sobre-fig">
+            <img src="img/sobre-ilustracao.svg" alt="Ilustração de um monitor com código ligado a servidores, ao lado de uma bola de futebol e de um controle de videogame" loading="lazy">
+          </figure>
+        </div>
+        <div class="sobre-texto">
+          <p>Sou estudante de Análise e Desenvolvimento de Sistemas no IFTM, campus Paracatu, e estou no 4º período. Entrei na área por um motivo simples: sempre gostei de computador.</p>
+          <p>Estou construindo minha base em front-end, com HTML, CSS e JavaScript, e caminhando para o back end, a parte do sistema que trabalha por trás da tela. Nessa transição, já desenvolvi uma API com Python e banco de dados e criei aplicações em Java.</p>
+          <p>Também estudo automação e inteligência artificial, e publico no GitHub tudo o que aprendo pelo caminho.</p>
+          <p>Quero trabalhar como desenvolvedor para empresas do exterior, com foco em back end, e no futuro chegar a um cargo executivo.</p>
+          <p>Quando não estou programando, estou jogando ou assistindo futebol.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao secao-alt">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <p class="intro">Linguagens e ferramentas que uso nos meus projetos, do front-end ao back end.</p>
+        <ul class="skills">
+          <li><i class="fa-brands fa-html5"></i><span>HTML5</span></li>
+          <li><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></li>
+          <li><i class="fa-brands fa-js"></i><span>JavaScript</span></li>
+          <li><i class="fa-brands fa-git-alt"></i><span>Git</span></li>
+          <li><i class="fa-brands fa-github"></i><span>GitHub</span></li>
+          <li><i class="fa-brands fa-python"></i><span>Python</span></li>
+          <li><i class="fa-brands fa-java"></i><span>Java</span></li>
+          <li><i class="fa-solid fa-database"></i><span>SQL</span></li>
+          <li><i class="fa-solid fa-server"></i><span>APIs REST</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2>Projetos</h2>
+        <p class="intro">Três trabalhos de front-end que mostram a base que construí até aqui. Cada um tem o site no ar e o código aberto no GitHub.</p>
+        <div class="projetos">
+          <article class="card">
+            <img src="img/print-chamados.jpg" alt="Captura de tela do Gestor de Chamados, com formulário de novo ticket e fila de atendimento" loading="lazy">
+            <div class="card-corpo">
+              <h3>Gestor de Chamados</h3>
+              <p>Sistema de helpdesk para registrar e acompanhar chamados: cria tickets com assunto, prioridade e detalhes e filtra a fila por status. Os dados ficam salvos no navegador.</p>
+              <p class="tags">HTML5, CSS3, JavaScript</p>
+              <div class="card-links">
+                <a href="https://devjeangomes.github.io/gestor-chamados-tickets/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/DevJeanGomes/gestor-chamados-tickets" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/print-orcamento.jpg" alt="Captura de tela do Controle de Orçamento, com formulário de lançamento e filtros" loading="lazy">
+            <div class="card-corpo">
+              <h3>Controle de Orçamento</h3>
+              <p>Aplicação para registrar receitas e despesas com descrição, valor, categoria e data, com filtros por mês e por tipo.</p>
+              <p class="tags">HTML5, CSS3, JavaScript</p>
+              <div class="card-links">
+                <a href="https://devjeangomes.github.io/controle-orcamento-web/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/DevJeanGomes/controle-orcamento-web" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/print-jcpg.jpg" alt="Captura de tela da landing page da JCPG Consultoria, com título, botão e números da empresa" loading="lazy">
+            <div class="card-corpo">
+              <h3>JCPG Consultoria</h3>
+              <p>Landing page de uma consultoria de investimentos, criada do wireframe ao código, com layout responsivo, serviços, depoimentos e contato.</p>
+              <p class="tags">HTML5, CSS3, Flexbox, Grid</p>
+              <div class="card-links">
+                <a href="https://devjeangomes.github.io/projeto-webdesign-jean/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/DevJeanGomes/projeto-webdesign-jean" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="rodape">
+    <div class="container contato-grid">
+      <div>
+        <h2>Vamos conversar</h2>
+        <p>Estou aberto a estágio, projetos e conversas sobre desenvolvimento. Me escreva e eu respondo.</p>
+        <ul class="redes">
+          <li><a href="https://github.com/DevJeanGomes" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://www.instagram.com/_jeanzin10/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jean.gomes@estudante.iftm.edu.br&amp;su=Contato%20pelo%20portf%C3%B3lio" aria-label="Enviar e-mail pelo Gmail" target="_blank" rel="noopener"><i class="fa-solid fa-envelope"></i></a></li>
+        </ul>
+        <p class="email-alt">Prefere outro app de e-mail? Escreva para <a href="mailto:jean.gomes@estudante.iftm.edu.br?subject=Contato%20pelo%20portf%C3%B3lio">jean.gomes@estudante.iftm.edu.br</a></p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+        <label for="msg">Mensagem</label>
+        <textarea id="msg" name="msg" rows="4" required></textarea>
+        <button type="submit" class="btn btn-primario">Enviar mensagem</button>
+        <p class="form-nota">Ao enviar, o Gmail abre com a mensagem pronta para mim.</p>
+        <p class="form-status" id="status" role="status"></p>
+      </form>
+    </div>
+    <p class="copy">&copy; 2026 Jean Gomes. Feito à mão com HTML, CSS e JavaScript. Ícone de <a href="https://www.flaticon.com/" target="_blank" rel="noopener">Flaticon</a>.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
