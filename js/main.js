@@ -3,7 +3,7 @@ const botaoTema = document.getElementById('tema');
 const burger = document.getElementById('burger');
 const menu = document.getElementById('menu');
 const form = document.getElementById('form');
-const status = document.getElementById('status');
+const statusMsg = document.getElementById('status');
 
 // Modo escuro: usa a preferência salva ou a do sistema
 try {
@@ -31,20 +31,31 @@ burger.addEventListener('click', () => {
 menu.addEventListener('click', (e) => { if (e.target.tagName === 'A') fecharMenu(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecharMenu(); });
 
-// Formulário: abre o Gmail com a mensagem pronta para o Jean
-const EMAIL = 'jean.gomes@estudante.iftm.edu.br';
+// Formulário: abre o Gmail com a mensagem pronta
 form.addEventListener('submit', (e) => {
   e.preventDefault();
-  if (!form.checkValidity()) {
-    status.textContent = 'Preencha nome, e-mail válido e mensagem.';
+  const nome = form.nome.value.trim();
+  const emailRemetente = form.email.value.trim();
+  const mensagem = form.msg.value.trim();
+
+  if (!nome || !form.email.checkValidity() || !emailRemetente || !mensagem) {
+    statusMsg.textContent = 'Preencha nome, e-mail válido e mensagem sem deixar campos vazios.';
     return;
   }
-  const nome = form.nome.value.trim();
+
   const assunto = 'Contato pelo portfólio - ' + nome;
-  const corpo = 'Olá, Jean!\n\n' + form.msg.value.trim() + '\n\nDe: ' + nome + ' (' + form.email.value.trim() + ')';
+  const corpo = 'Olá, Jean!\n\n' + mensagem + '\n\nDe: ' + nome + ' (' + emailRemetente + ')';
   const url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL) +
     '&su=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
-  window.open(url, '_blank', 'noopener');
-  status.textContent = 'Abri o Gmail com sua mensagem. Se preferir outro app, use o e-mail acima.';
+
+  const janela = window.open(url, '_blank', 'noopener,noreferrer');
+  if (!janela) {
+    statusMsg.textContent = 'O navegador bloqueou a nova aba. Use o link de e-mail ao lado para enviar.';
+    return;
+  }
+
+  statusMsg.textContent = 'Abri o Gmail com sua mensagem. Se preferir outro app, use o e-mail acima.';
   form.reset();
 });
+  form.reset();
+
