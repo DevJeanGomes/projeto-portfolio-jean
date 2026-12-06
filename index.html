@@ -8,9 +8,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Syne:wght@700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="icon" type="image/png" href="img/flaticon.png">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="progresso" aria-hidden="true"></div>
   <header class="topo">
     <div class="container topo-flex">
       <a href="#inicio" class="logo"><img src="img/icone-portfolio.png" alt="" width="24" height="24">Jean Gomes</a>
@@ -35,7 +37,8 @@
         <div class="hero-texto">
           <p class="hero-intro">Olá, eu sou</p>
           <h1>Jean Gomes</h1>
-          <p class="hero-frase">Estudante de ADS construindo a base em front-end e caminhando para o back end<span class="cursor" aria-hidden="true"></span></p>
+          <p class="hero-frase">Estudante de ADS construindo a base em front-end e caminhando para o back end</p>
+          <p class="hero-agora">Estudando agora: <strong class="digita" data-palavras="Python,Java,SQL,APIs REST,JavaScript">Python</strong></p>
           <div class="hero-botoes">
             <a href="#projetos" class="btn btn-primario">Ver projetos</a>
             <a href="#contato" class="btn btn-contorno">Falar comigo</a>
@@ -46,6 +49,13 @@
         </figure>
       </div>
     </section>
+
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <div class="faixa-grupo"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span><span>Git</span><span>GitHub</span><span>APIs REST</span></div>
+        <div class="faixa-grupo"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span><span>Git</span><span>GitHub</span><span>APIs REST</span></div>
+      </div>
+    </div>
 
     <section id="sobre" class="secao">
       <div class="container sobre-grid">
@@ -153,7 +163,7 @@
         <p class="form-status" id="status" role="status"></p>
       </form>
     </div>
-      <p class="copy">&copy; 2026 Jean Gomes. Desenvolvido com HTML, CSS e JavaScript.</a>.</p>
+    <p class="copy">&copy; 2026 Jean Gomes. Desenvolvido com HTML, CSS e JavaScript. Ícone de <a href="https://www.flaticon.com/" target="_blank" rel="noopener">Flaticon</a>.</p>
   </footer>
   <script src="js/main.js"></script>
 </body>
