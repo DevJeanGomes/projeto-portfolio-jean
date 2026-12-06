@@ -21,6 +21,7 @@
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#habilidades">Habilidades</a></li>
           <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#notas">Notas</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
@@ -37,7 +38,8 @@
         <div class="hero-texto">
           <p class="hero-intro">Olá, eu sou</p>
           <h1>Jean Gomes</h1>
-          <p class="hero-frase">Estudante de ADS construindo a base em front-end e caminhando para o back end</p>
+          <p class="hero-lema">Código que trabalha <em>por trás da tela</em></p>
+          <p class="hero-frase">Estudante de ADS construindo a base em <span class="nq">front-end</span> e caminhando para o <span class="nq">back end</span></p>
           <p class="hero-agora">Estudando agora: <strong class="digita" data-palavras="Python,Java,SQL,APIs REST,JavaScript">Python</strong></p>
           <div class="hero-botoes">
             <a href="#projetos" class="btn btn-primario">Ver projetos</a>
@@ -75,7 +77,16 @@
       </div>
     </section>
 
-    <section id="habilidades" class="secao secao-alt">
+    <section class="secao secao-alt">
+      <div class="container">
+        <figure class="citacao-fig">
+          <blockquote class="citacao"><p>Quero entender o que acontece por trás da tela.</p></blockquote>
+          <figcaption>Jean Gomes, sobre o que me move na programação</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao">
       <div class="container">
         <h2>Habilidades</h2>
         <p class="intro">Linguagens e ferramentas que uso nos meus projetos, do front-end ao back end.</p>
@@ -96,44 +107,85 @@
     <section id="projetos" class="secao">
       <div class="container">
         <h2>Projetos</h2>
-        <p class="intro">Três trabalhos de front-end que mostram a base que construí até aqui. Cada um tem o site no ar e o código aberto no GitHub.</p>
-        <div class="projetos">
-          <article class="card">
+        <p class="intro">Três trabalhos de front-end que mostram a base que construí até aqui. Clique no print para ampliar. Cada projeto tem o site no ar e o código aberto no GitHub.</p>
+        <div class="capitulos">
+        <article class="capitulo">
+          <button type="button" class="capitulo-img" data-ampliar="img/print-chamados.jpg" data-alt="Captura de tela do Gestor de Chamados, com formulário de novo ticket e fila de atendimento" data-legenda="Gestor de Chamados" aria-label="Ampliar o print de Gestor de Chamados">
             <img src="img/print-chamados.jpg" alt="Captura de tela do Gestor de Chamados, com formulário de novo ticket e fila de atendimento" loading="lazy">
-            <div class="card-corpo">
-              <h3>Gestor de Chamados</h3>
-              <p>Sistema de helpdesk para registrar e acompanhar chamados: cria tickets com assunto, prioridade e detalhes e filtra a fila por status. Os dados ficam salvos no navegador.</p>
-              <p class="tags">HTML5, CSS3, JavaScript</p>
-              <div class="card-links">
-                <a href="https://devjeangomes.github.io/gestor-chamados-tickets/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a href="https://github.com/DevJeanGomes/gestor-chamados-tickets" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
-              </div>
+          </button>
+          <div class="capitulo-texto">
+            <p class="capitulo-rotulo">Projeto 01 de 03</p>
+            <h3>Gestor de Chamados</h3>
+            <p class="capitulo-meta">Aplicação web · HTML5, CSS3, JavaScript</p>
+            <p>Sistema de helpdesk para registrar e acompanhar chamados: cria tickets com assunto, prioridade e detalhes e filtra a fila por status.</p>
+            <p class="capitulo-destaque">Destaques: filtros por status e dados salvos no navegador.</p>
+            <div class="card-links">
+              <a href="https://devjeangomes.github.io/gestor-chamados-tickets/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/DevJeanGomes/gestor-chamados-tickets" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
             </div>
-          </article>
-          <article class="card">
+          </div>
+        </article>
+        <article class="capitulo">
+          <button type="button" class="capitulo-img" data-ampliar="img/print-orcamento.jpg" data-alt="Captura de tela do Controle de Orçamento, com formulário de lançamento e filtros" data-legenda="Controle de Orçamento" aria-label="Ampliar o print de Controle de Orçamento">
             <img src="img/print-orcamento.jpg" alt="Captura de tela do Controle de Orçamento, com formulário de lançamento e filtros" loading="lazy">
-            <div class="card-corpo">
-              <h3>Controle de Orçamento</h3>
-              <p>Aplicação para registrar receitas e despesas com descrição, valor, categoria e data, com filtros por mês e por tipo.</p>
-              <p class="tags">HTML5, CSS3, JavaScript</p>
-              <div class="card-links">
-                <a href="https://devjeangomes.github.io/controle-orcamento-web/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a href="https://github.com/DevJeanGomes/controle-orcamento-web" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
-              </div>
+          </button>
+          <div class="capitulo-texto">
+            <p class="capitulo-rotulo">Projeto 02 de 03</p>
+            <h3>Controle de Orçamento</h3>
+            <p class="capitulo-meta">Aplicação web · HTML5, CSS3, JavaScript</p>
+            <p>Aplicação para registrar receitas e despesas com descrição, valor, categoria e data, com filtros por mês e por tipo.</p>
+            <p class="capitulo-destaque">Destaques: lançamentos por categoria e filtros combinados.</p>
+            <div class="card-links">
+              <a href="https://devjeangomes.github.io/controle-orcamento-web/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/DevJeanGomes/controle-orcamento-web" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
             </div>
-          </article>
-          <article class="card">
+          </div>
+        </article>
+        <article class="capitulo">
+          <button type="button" class="capitulo-img" data-ampliar="img/print-jcpg.jpg" data-alt="Captura de tela da landing page da JCPG Consultoria, com título, botão e números da empresa" data-legenda="JCPG Consultoria" aria-label="Ampliar o print de JCPG Consultoria">
             <img src="img/print-jcpg.jpg" alt="Captura de tela da landing page da JCPG Consultoria, com título, botão e números da empresa" loading="lazy">
-            <div class="card-corpo">
-              <h3>JCPG Consultoria</h3>
-              <p>Landing page de uma consultoria de investimentos, criada do wireframe ao código, com layout responsivo, serviços, depoimentos e contato.</p>
-              <p class="tags">HTML5, CSS3, Flexbox, Grid</p>
-              <div class="card-links">
-                <a href="https://devjeangomes.github.io/projeto-webdesign-jean/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a href="https://github.com/DevJeanGomes/projeto-webdesign-jean" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
-              </div>
+          </button>
+          <div class="capitulo-texto">
+            <p class="capitulo-rotulo">Projeto 03 de 03</p>
+            <h3>JCPG Consultoria</h3>
+            <p class="capitulo-meta">Landing page · HTML5, CSS3, Flexbox, Grid</p>
+            <p>Landing page de uma consultoria de investimentos, criada do wireframe ao código, com layout responsivo, serviços, depoimentos e contato.</p>
+            <p class="capitulo-destaque">Destaques: do wireframe ao código e layout responsivo.</p>
+            <div class="card-links">
+              <a href="https://devjeangomes.github.io/projeto-webdesign-jean/" class="link-card" target="_blank" rel="noopener">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/DevJeanGomes/projeto-webdesign-jean" class="link-card" target="_blank" rel="noopener">Código <i class="fa-brands fa-github"></i></a>
             </div>
-          </article>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section id="notas" class="secao secao-alt">
+      <div class="container">
+        <h2>Notas de estudo</h2>
+        <p class="intro">Arraste ou role para o lado. Seis trechos de código que resumem o que venho estudando.</p>
+        <div class="notas" tabindex="0" role="region" aria-label="Trechos de código, role para o lado">
+        <figure class="nota"><figcaption>HTML5</figcaption><pre><code>&lt;section aria-labelledby=&quot;titulo&quot;&gt;
+  &lt;h2 id=&quot;titulo&quot;&gt;Olá, mundo&lt;/h2&gt;
+  &lt;p&gt;HTML com significado.&lt;/p&gt;
+&lt;/section&gt;</code></pre></figure>
+        <figure class="nota"><figcaption>CSS3</figcaption><pre><code>.projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}</code></pre></figure>
+        <figure class="nota"><figcaption>JavaScript</figcaption><pre><code>async function buscar(url) {
+  const resposta = await fetch(url);
+  return resposta.json();
+}</code></pre></figure>
+        <figure class="nota"><figcaption>Python</figcaption><pre><code>@app.get(&quot;/saude&quot;)
+def saude():
+    return {&quot;status&quot;: &quot;ok&quot;}</code></pre></figure>
+        <figure class="nota"><figcaption>SQL</figcaption><pre><code>SELECT categoria, SUM(valor)
+FROM lancamentos
+GROUP BY categoria;</code></pre></figure>
+        <figure class="nota"><figcaption>Java</figcaption><pre><code>public record Parcela(int numero, double valor) {
+}</code></pre></figure>
         </div>
       </div>
     </section>
@@ -156,6 +208,14 @@
         <input type="text" id="nome" name="nome" required>
         <label for="email">E-mail</label>
         <input type="email" id="email" name="email" required>
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto" required>
+          <option value="">Escolha um assunto</option>
+          <option>Estágio</option>
+          <option>Projeto ou parceria</option>
+          <option>Dúvida</option>
+          <option>Outro</option>
+        </select>
         <label for="msg">Mensagem</label>
         <textarea id="msg" name="msg" rows="4" required></textarea>
         <button type="submit" class="btn btn-primario">Enviar mensagem</button>
@@ -165,6 +225,13 @@
     </div>
     <p class="copy">&copy; 2026 Jean Gomes. Desenvolvido com HTML, CSS e JavaScript. Ícone de <a href="https://www.flaticon.com/" target="_blank" rel="noopener">Flaticon</a>.</p>
   </footer>
+  <dialog id="lightbox" class="lightbox" aria-label="Print do projeto ampliado">
+    <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-rodape">
+      <p id="lightbox-legenda"></p>
+      <button type="button" id="lightbox-fechar" class="btn btn-contorno">Fechar (Esc)</button>
+    </div>
+  </dialog>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -51,13 +51,14 @@ if (form && statusMsg) {
     const nome = form.nome.value.trim();
     const emailRemetente = form.email.value.trim();
     const mensagem = form.msg.value.trim();
+    const tipo = form.assunto.value;
 
-    if (!nome || !form.email.checkValidity() || !emailRemetente || !mensagem) {
-      statusMsg.textContent = 'Preencha nome, e-mail válido e mensagem sem deixar campos vazios.';
+    if (!nome || !form.email.checkValidity() || !emailRemetente || !tipo || !mensagem) {
+      statusMsg.textContent = 'Preencha nome, e-mail válido, assunto e mensagem.';
       return;
     }
 
-    const assunto = 'Contato pelo portfólio - ' + nome;
+    const assunto = 'Portfólio: ' + tipo + ' - ' + nome;
     const corpo = 'Olá, Jean!\n\n' + mensagem + '\n\nDe: ' + nome + ' (' + emailRemetente + ')';
     const url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL) +
       '&su=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
@@ -77,7 +78,7 @@ function iniciarAnimacoes() {
   const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // itens que aparecem ao rolar
-  const itens = document.querySelectorAll('.secao h2, .intro, .sobre-fig, .sobre-texto p, .skills li, .card, .contato-grid > *');
+  const itens = document.querySelectorAll('.secao h2, .intro, .sobre-fig, .sobre-texto p, .citacao-fig, .skills li, .capitulo, .notas, .contato-grid > *');
   itens.forEach((item) => {
     const posicao = [...item.parentElement.children].indexOf(item);
     item.style.setProperty('--atraso', Math.min(posicao, 6) * 90 + 'ms');
@@ -165,3 +166,52 @@ function iniciarAnimacoes() {
 }
 
 iniciarAnimacoes();
+
+// print ampliado
+function iniciarLightbox() {
+  const caixa = document.getElementById('lightbox');
+  if (!caixa || !caixa.showModal) return;
+  const imagem = document.getElementById('lightbox-img');
+  const legenda = document.getElementById('lightbox-legenda');
+
+  document.querySelectorAll('[data-ampliar]').forEach((botao) => {
+    botao.addEventListener('click', () => {
+      imagem.src = botao.dataset.ampliar;
+      imagem.alt = botao.dataset.alt;
+      legenda.textContent = botao.dataset.legenda;
+      caixa.showModal();
+    });
+  });
+
+  document.getElementById('lightbox-fechar').addEventListener('click', () => caixa.close());
+  caixa.addEventListener('click', (e) => {
+    if (e.target === caixa) caixa.close();
+  });
+}
+
+// notas de estudo: arrastar com o mouse
+function iniciarNotas() {
+  const trilho = document.querySelector('.notas');
+  if (!trilho) return;
+  let arrastando = false;
+  let inicioX = 0;
+  let inicioScroll = 0;
+
+  trilho.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    arrastando = true;
+    inicioX = e.clientX;
+    inicioScroll = trilho.scrollLeft;
+    trilho.classList.add('arrastando');
+  });
+  addEventListener('pointermove', (e) => {
+    if (arrastando) trilho.scrollLeft = inicioScroll - (e.clientX - inicioX);
+  });
+  addEventListener('pointerup', () => {
+    arrastando = false;
+    trilho.classList.remove('arrastando');
+  });
+}
+
+iniciarLightbox();
+iniciarNotas();

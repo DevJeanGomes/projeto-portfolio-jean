@@ -678,6 +678,10 @@ h2 {
   animation-delay: .4s;
 }
 
+.hero-texto > :nth-child(6) {
+  animation-delay: .5s;
+}
+
 .hero-agora {
   margin-top: 1rem;
   color: var(--muted);
@@ -809,3 +813,55 @@ h2::after {
     display: none;
   }
 }
+
+/* revelação, projetos, notas e grão de filme */
+.hero h1 { font-size: clamp(3rem, 9vw, 6.5rem); margin-bottom: .5rem; }
+.hero-lema { max-width: 20ch; margin-bottom: 1.25rem; font-family: var(--f-display); font-size: clamp(1.8rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
+.hero-lema em { font-style: normal; color: transparent; -webkit-text-stroke: 1.5px var(--ink); }
+.hero-avatar img { animation: revelacao 1.8s ease .2s both; }
+@keyframes revelacao { from { filter: grayscale(1) blur(8px) brightness(.7); } to { filter: none; } }
+
+.citacao-fig { max-width: 24ch; }
+.citacao { font-family: var(--f-display); font-size: clamp(1.9rem, 5.5vw, 4rem); font-weight: 800; line-height: 1.08; letter-spacing: -.02em; }
+.citacao-fig figcaption { margin-top: 1.5rem; color: var(--muted); max-width: 40ch; }
+
+.capitulos { display: grid; }
+.capitulo { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center; padding: 3rem 0; border-top: 1px solid var(--line); }
+.capitulo:nth-child(even) .capitulo-img { order: 2; }
+.capitulo-img { display: block; overflow: hidden; padding: 0; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); cursor: zoom-in; }
+.capitulo-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .6s ease; }
+.capitulo-img:hover img, .capitulo-img:focus-visible img { transform: scale(1.04); }
+.js .capitulo-img img { filter: grayscale(1) brightness(.9); }
+.js .capitulo.visivel .capitulo-img img { filter: none; transition: filter 1.4s ease .3s, transform .6s ease; }
+.capitulo-texto { display: grid; gap: .75rem; }
+.capitulo-rotulo { color: var(--muted); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
+.capitulo h3 { font-size: clamp(1.8rem, 4vw, 2.75rem); }
+.capitulo-meta { font-weight: 700; }
+.capitulo-destaque { color: var(--muted); }
+
+.notas { display: flex; gap: 1rem; padding-bottom: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; cursor: grab; }
+.notas.arrastando { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+.nota { flex: 0 0 min(320px, 80vw); scroll-snap-align: start; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1rem; background: #0e1116; color: #eef0f4; transition: border-color .3s, transform .3s; }
+.nota:hover { border-color: #8394ff; transform: translateY(-4px); }
+.nota figcaption { margin-bottom: .75rem; color: #8394ff; font-weight: 700; }
+.nota pre { overflow-x: auto; font-family: ui-monospace, Consolas, monospace; font-size: .9rem; line-height: 1.6; }
+
+.form select { width: 100%; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .6rem; background: transparent; color: inherit; font: inherit; }
+.form select option { color: #0e1116; }
+.form select:focus { outline: none; border-color: #8394ff; box-shadow: 0 0 0 3px rgba(131, 148, 255, .4); }
+
+.lightbox { width: min(1000px, 92vw); padding: 0; border: 0; border-radius: 1rem; overflow: hidden; background: var(--surface); color: var(--ink); }
+.lightbox::backdrop { background: rgba(8, 10, 14, .8); }
+.lightbox img { width: 100%; }
+.lightbox-rodape { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; }
+
+body::after { content: ""; position: fixed; top: -50%; left: -50%; width: 200%; height: 200%; z-index: 15; pointer-events: none; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: grao 1s steps(1) infinite; }
+@keyframes grao { 0% { transform: translate(0, 0); } 20% { transform: translate(-3%, 2%); } 40% { transform: translate(2%, -3%); } 60% { transform: translate(-2%, -1%); } 80% { transform: translate(3%, 3%); } }
+
+@media (max-width: 820px) {
+  .capitulo { grid-template-columns: 1fr; gap: 1.5rem; padding: 2rem 0; }
+  .capitulo:nth-child(even) .capitulo-img { order: 0; }
+  .hero-lema { max-width: none; }
+}
+.hero .hero-frase { max-width: 40ch; }
+.hero-lema em, .nq { white-space: nowrap; }
